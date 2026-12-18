@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+arch
+torch
+yfinance
+chronos-forecasting
+transformers
+accelerate
+jupyter
+ipykernel
